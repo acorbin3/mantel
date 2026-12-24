@@ -1,0 +1,48 @@
+# Mantel
+
+> Photograph your kids' art and projects, saved with their age and grade.
+
+Mantel is a mobile app by Backflipped Studios LLC (https://backflippedstudios.com/). Available on: Google Play. Free with no limit on projects. Optional Mantel Cloud backup is $5.99 a month or $29.99 a year in the US. Contact: hello@backflippedstudios.com
+
+## Get the app
+
+- [Google Play](https://play.google.com/store/apps/details?id=com.corbin.capture_kids_projects)
+
+## Features
+
+- [Mantel overview](https://acorbin3.github.io/mantel/): Photograph your kids' drawings, models and school projects. Mantel adds their age and grade. Free on Android, saved on your phone. iPhone coming soon.
+- [Photograph your kids' artwork before you throw it away](https://acorbin3.github.io/mantel/photograph-kids-artwork/): Take a photo of each drawing before it leaves the fridge. Mantel saves it with your kid's name, age and grade in a few taps. Free on Android.
+- [Organize your kids' artwork by age and grade](https://acorbin3.github.io/mantel/organize-kids-artwork-by-age/): Add each kid's birthday once. Mantel labels every drawing and project with their age and school grade on that date. Free on Android.
+- [Save your kids' school projects when you can't keep the real thing](https://acorbin3.github.io/mantel/save-kids-school-projects/): The diorama can't live on the counter forever. Photograph it from every side and keep the story, the kid and the grade with it. Free on Android.
+- [Share your kids' artwork with grandparents](https://acorbin3.github.io/mantel/share-kids-artwork-with-grandparents/): Send a project's photos and a ready-made caption to grandparents by text or email. They don't need the app or an account. Free on Android.
+- [A private app for your kids' artwork, with no account needed](https://acorbin3.github.io/mantel/private-kids-artwork-app/): Mantel keeps your kids' artwork photos on your phone. No account and no ads. See exactly what is stored on the device and what is collected.
+- [Back up your kids' artwork photos so a lost phone doesn't lose them](https://acorbin3.github.io/mantel/back-up-kids-artwork-photos/): Mantel Cloud backs up your kids' projects and photos to your account for $5.99 a month or $29.99 a year, so a lost phone doesn't take them too.
+
+## Guides
+
+- [Kids' artwork storage ideas for a pile that keeps growing](https://acorbin3.github.io/mantel/guides/kids-artwork-storage-ideas/): Where drawings can go: a landing tray, a rotating display, one keep box per kid, a photo, a second use, or the recycling.
+- [How to take good photos of your kids' artwork with a phone](https://acorbin3.github.io/mantel/guides/take-good-photos-of-kids-artwork/): Light, angle, shadows and glare: how to get a clear, straight photo of a drawing or painting with any phone.
+- [Which kids' artwork to keep and which to let go](https://acorbin3.github.io/mantel/guides/which-kids-artwork-to-keep/): Simple tests for sorting a stack of drawings: what is worth keeping on paper, what can go, and what to photograph.
+- [How to organize kids' school papers by year](https://acorbin3.github.io/mantel/guides/organize-school-papers-by-year/): A file box per child with a folder per grade, an inbox for the school year, and a short list of what to keep.
+- [What to write on the back of your kids' artwork](https://acorbin3.github.io/mantel/guides/what-to-write-on-kids-artwork/): The four details to record on every drawing, how to write them without damage, and how to label photos of artwork.
+- [How to photograph a 3D school project before it falls apart](https://acorbin3.github.io/mantel/guides/photograph-3d-school-projects/): Background, light and a shot list for dioramas, models, sculptures and science fair boards that can't be kept.
+- [How to get your kids' artwork to grandparents who live far away](https://acorbin3.github.io/mantel/guides/kids-art-for-long-distance-grandparents/): Mailing originals compared with sending photos, how to mail artwork so it arrives flat, and a rhythm you can keep up.
+- [What to do with your kids' schoolwork at the end of the year](https://acorbin3.github.io/mantel/guides/end-of-school-year-paper-sorting/): A one-hour end-of-year sort: gather everything, make four piles, pick the keepers, photograph the rest and file by grade.
+- [Is it safe to post your kids' artwork online?](https://acorbin3.github.io/mantel/guides/posting-kids-artwork-online-safely/): What a drawing and its photo can reveal, how public posts compare with private messages, and habits that keep details out.
+- [Where to store photos of your kids' artwork so you don't lose them](https://acorbin3.github.io/mantel/guides/where-to-store-photos-of-kids-artwork/): Phone, cloud, drive and prints compared, plus the three-copies rule and the difference between a sync and a backup.
+- [How to digitize a box of old kids' artwork](https://acorbin3.github.io/mantel/guides/digitize-old-kids-artwork/): A workflow for a backlog: sort by child and year, date the pieces, choose scanner or phone, label as you go.
+- [How to throw away kids' artwork without the guilt](https://acorbin3.github.io/mantel/guides/throw-away-kids-artwork-without-guilt/): Choose what stays first, involve your kid, make a record, and recycle the rest where it won't be found.
+- [What grade is a child in at each age in the US?](https://acorbin3.github.io/mantel/guides/what-grade-by-age/): The usual US grade for every age from preschool to 12th, how cutoff dates work, and how to find the grade for a past date.
+
+## Common questions
+
+- Is Mantel free? Yes. The app is free with no limit on projects. Mantel Cloud, the optional backup, costs $5.99 a month or $29.99 a year in the US.
+- Is Mantel available for iPhone? Not yet. Mantel is on Google Play for Android now, and the iPhone version is coming soon.
+- Do I need an account? No. You can use the whole free app without one. You only need an account if you turn on cloud backup.
+- Where are my photos stored? On the free plan they are stored on your phone only. With Mantel Cloud they are also saved to your account so you can restore them on a new phone.
+- What happens if I lose my phone? On the free plan the projects are gone, because they only existed on that phone. With Mantel Cloud you sign in on the new phone and they download again.
+- Do my kids get accounts? No. Mantel is for parents. You enter a kid's name and birthday yourself, and you can change or delete them at any time.
+
+## Optional
+
+- [Full text of every page](https://acorbin3.github.io/mantel/llms-full.txt)
